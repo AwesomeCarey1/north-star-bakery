@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | North Star Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="Bakery_c/bakery-logo_c.png" alt="North Star Bakery" width="150">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact North Star Bakery</h1>
+    <section>
+      <h2>Hours and Location</h2>
+      <p>Sample location: 18 Maple Lane.</p>
+      <p>Sample hours: Tuesday–Sunday, 7 a.m.–3 p.m.</p>
+    </section>
+    <section>
+      <h2>Preorder and Inquiry Form</h2>
+      <p>For preorders, tell us your preferred pickup date and list the
+         items and quantities. Use the details field for general questions.</p>
+      <form>
+        <fieldset>
+          <legend>Bakery request</legend>
+          <p>
+            <label for="name">Name (required)</label>
+            <input id="name" name="name" autocomplete="name" required>
+          </p>
+          <p>
+            <label for="email">Email (required)</label>
+            <input id="email" name="email" type="email"
+                   autocomplete="email" required>
+          </p>
+          <p>
+            <label for="request">Request type (required)</label>
+            <select id="request" name="request" required>
+              <option value="">Choose one</option>
+              <option value="preorder">Preorder</option>
+              <option value="question">General question</option>
+            </select>
+          </p>
+          <p>
+            <label for="pickup">Preferred pickup date (for preorders)</label>
+            <input id="pickup" name="pickup" type="date">
+          </p>
+          <p>
+            <label for="details">Item details or question (required)</label>
+            <textarea id="details" name="details" rows="4" required></textarea>
+          </p>
+          <p>
+            <label for="allergies">Allergy notes (if applicable)</label>
+            <textarea id="allergies" name="allergies" rows="3"></textarea>
+          </p>
+          <button type="submit">Submit request</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>North Star Bakery</p>
+  </footer>
+</body>
+</html>

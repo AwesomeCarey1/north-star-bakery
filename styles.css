@@ -1,0 +1,182 @@
+:root {
+  --cream: #fff8f0;
+  --brown: #6b3e26;
+  --peach: #f4d2b9;
+  --charcoal: #2f2a26;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--charcoal);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+body > header,
+main,
+body > footer {
+  padding: 1rem max(1rem, calc((100% - 68rem) / 2));
+}
+
+body > header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  background: var(--peach);
+  border-bottom: 2px solid var(--brown);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  font-weight: bold;
+}
+
+a {
+  color: var(--brown);
+}
+
+nav a[aria-current="page"],
+button {
+  background: var(--brown);
+  color: var(--cream);
+  border-radius: 0.4rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--charcoal);
+  outline-offset: 3px;
+}
+
+main {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+h1,
+h2 {
+  color: var(--brown);
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin: 0 0 0.75rem;
+}
+
+p {
+  max-width: 65ch;
+}
+
+section {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--brown);
+  border-radius: 0.6rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 1rem 0;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+}
+
+audio {
+  max-width: 100%;
+}
+
+form {
+  max-width: 38rem;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--brown);
+  border-radius: 0.4rem;
+}
+
+legend,
+label {
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.65rem;
+  background: var(--cream);
+  color: var(--charcoal);
+  border: 1px solid var(--brown);
+  border-radius: 0.25rem;
+  font: inherit;
+}
+
+button {
+  padding: 0.65rem 1rem;
+  border: 2px solid var(--brown);
+  font: inherit;
+  cursor: pointer;
+}
+
+body > footer {
+  background: var(--brown);
+  color: var(--cream);
+}
+
+@media (min-width: 48rem) {
+  body > header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  section {
+    padding: 1.5rem;
+  }
+}
