@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | North Star Bakery</title>
-    <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -18,54 +19,74 @@
       </ul>
     </nav>
   </header>
+
   <main>
     <h1>Contact North Star Bakery</h1>
+
     <section>
       <h2>Hours and Location</h2>
       <p>Sample location: 18 Maple Lane.</p>
       <p>Sample hours: Tuesday–Sunday, 7 a.m.–3 p.m.</p>
     </section>
+
     <section>
       <h2>Preorder and Inquiry Form</h2>
-      <p>For preorders, tell us your preferred pickup date and list the
-         items and quantities. Use the details field for general questions.</p>
-      <form>
+      <p>For preorders, choose a pickup date and list your items and quantities.
+         You can also use the details field to ask a general question.</p>
+
+      <form id="bakery-request-form">
         <fieldset>
           <legend>Bakery request</legend>
+
           <p>
             <label for="name">Name (required)</label>
-            <input id="name" name="name" autocomplete="name" required>
+            <input type="text" id="name" name="name" autocomplete="name"
+                   aria-describedby="name-error" required>
+            <span class="field-error" id="name-error"></span>
           </p>
+
           <p>
             <label for="email">Email (required)</label>
-            <input id="email" name="email" type="email"
-                   autocomplete="email" required>
+            <input type="email" id="email" name="email" autocomplete="email"
+                   aria-describedby="email-error" required>
+            <span class="field-error" id="email-error"></span>
           </p>
+
           <p>
             <label for="request">Request type (required)</label>
-            <select id="request" name="request" required>
+            <select id="request" name="request" aria-describedby="request-error" required>
               <option value="">Choose one</option>
               <option value="preorder">Preorder</option>
               <option value="question">General question</option>
             </select>
+            <span class="field-error" id="request-error"></span>
           </p>
+
           <p>
-            <label for="pickup">Preferred pickup date (for preorders)</label>
-            <input id="pickup" name="pickup" type="date">
+            <label for="pickup">Preferred pickup date (required for preorders)</label>
+            <input type="date" id="pickup" name="pickup" aria-describedby="pickup-error">
+            <span class="field-error" id="pickup-error"></span>
           </p>
+
           <p>
             <label for="details">Item details or question (required)</label>
-            <textarea id="details" name="details" rows="4" required></textarea>
+            <textarea id="details" name="details" rows="4"
+                      aria-describedby="details-error" required></textarea>
+            <span class="field-error" id="details-error"></span>
           </p>
+
           <p>
             <label for="allergies">Allergy notes (if applicable)</label>
             <textarea id="allergies" name="allergies" rows="3"></textarea>
           </p>
+
           <button type="submit">Submit request</button>
+          <p id="form-status" role="status"></p>
         </fieldset>
       </form>
     </section>
   </main>
+
   <footer>
     <p>North Star Bakery</p>
   </footer>

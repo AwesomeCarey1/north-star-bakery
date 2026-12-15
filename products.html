@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
-    <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -18,9 +19,11 @@
       </ul>
     </nav>
   </header>
+
   <main>
     <h1>Bakery Products</h1>
     <p>Prices below are sample ranges.</p>
+
     <section>
       <h2>Breads</h2>
       <p>Choose a crusty loaf for soup, toast, or sandwiches. $5–$9 per loaf.</p>
@@ -29,17 +32,39 @@
              alt="Round loaf with a flour-dusted crust resting on a cloth">
         <figcaption>Our Signature Loaf is available for preorder.</figcaption>
       </figure>
+      <button type="button" data-favorite="loaf" aria-pressed="false" hidden>
+        Favorite Signature Loaf
+      </button>
     </section>
+
     <section>
       <h2>Pastries</h2>
       <p>Try buttery croissants or fruit pastries. $3–$6 each.</p>
+      <button type="button" data-favorite="croissant" aria-pressed="false" hidden>
+        Favorite butter croissant
+      </button>
     </section>
+
     <section>
       <h2>Cakes</h2>
       <p>Ask about vanilla or chocolate cakes for birthdays. $30–$60 each.</p>
+      <button type="button" data-favorite="cake" aria-pressed="false" hidden>
+        Favorite birthday cake
+      </button>
       <p><a href="contact.html">Ask about a cake preorder</a></p>
     </section>
+
+    <section aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your Bakery Favorites</h2>
+      <p>Click a favorite button to add or remove an item.</p>
+      <p id="favorites-status" role="status"></p>
+      <ul id="favorites-list">
+        <li>No favorites saved yet.</li>
+      </ul>
+      <p><a href="contact.html">Ask about your favorites</a></p>
+    </section>
   </main>
+
   <footer>
     <p>North Star Bakery</p>
   </footer>

@@ -180,3 +180,17 @@ body > footer {
     padding: 1.5rem;
   }
 }
+button[data-favorite][aria-pressed="true"] {
+  background: var(--peach);
+  color: var(--brown);
+}
+
+.field-error {
+  display: block;
+  color: var(--brown);
+  font-weight: bold;
+}
+
+[aria-invalid="true"] {
+  border: 2px solid var(--brown);
+}
